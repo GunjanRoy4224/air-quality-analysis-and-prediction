@@ -1,0 +1,6 @@
+pollutant,kruskal_h,kruskal_p,ne_vs_sw_hedges_g,ne_vs_sw_magnitude,series_lag1_acf,series_effective_n
+PM2.5 (µg/m³),35.216,0.0,0.543,Medium,0.722,57.3
+PM10 (µg/m³),105.223,0.0,1.354,Large,0.859,26.8
+NO2 (µg/m³),194.708,0.0,1.865,Large,0.964,6.5
+SO2 (µg/m³),71.285,0.0,0.786,Medium,0.374,162.6
+Ozone (µg/m³),121.15,0.0,1.39,Large,0.811,37.4

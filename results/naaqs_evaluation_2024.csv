@@ -1,0 +1,17 @@
+station,pollutant,valid_days,sample_mean,annual_limit,daily_24h_limit,daily_exceedance_days,daily_exceedance_pct,lag1_acf,effective_n,exploratory_t_stat,exploratory_p_value,assessment
+Manali (2024),PM2.5 (µg/m³),355,32.399,40.0,60.0,30.0,8.45,0.722,57.3,-7.839,1.0,Exploratory mean <= annual limit
+Manali (2024),PM10 (µg/m³),353,63.303,60.0,100.0,53.0,15.01,0.859,26.8,1.52,0.06465,Exploratory mean > annual limit
+Manali (2024),NO2 (µg/m³),357,8.94,40.0,80.0,0.0,0.0,0.964,6.5,-98.323,1.0,Exploratory mean <= annual limit
+Manali (2024),SO2 (µg/m³),357,7.41,50.0,80.0,0.0,0.0,0.374,162.6,-148.157,1.0,Exploratory mean <= annual limit
+Manali (2024),NH3 (µg/m³),357,21.248,100.0,400.0,0.0,0.0,0.901,18.6,-304.347,1.0,Exploratory mean <= annual limit
+Manali (2024),Benzene (µg/m³),358,1.308,5.0,,,,0.405,151.7,-64.537,1.0,Exploratory mean <= annual limit
+Manali (2024),CO (mg/m³),356,1.556,,,,,0.766,47.2,,,Not directly testable (8h/1h standard only)
+Manali (2024),Ozone (µg/m³),359,16.111,,,,,0.811,37.4,,,Not directly testable (8h/1h standard only)
+Velachery (2024),PM2.5 (µg/m³),352,28.037,40.0,60.0,7.0,1.99,0.664,71.1,-14.593,1.0,Exploratory mean <= annual limit
+Velachery (2024),PM10 (µg/m³),348,48.529,60.0,100.0,7.0,2.01,0.733,53.7,-8.884,1.0,Exploratory mean <= annual limit
+Velachery (2024),NO2 (µg/m³),351,16.761,40.0,80.0,0.0,0.0,0.874,23.5,-75.786,1.0,Exploratory mean <= annual limit
+Velachery (2024),SO2 (µg/m³),354,9.808,50.0,80.0,0.0,0.0,0.788,42.0,-118.106,1.0,Exploratory mean <= annual limit
+Velachery (2024),NH3 (µg/m³),345,43.896,100.0,400.0,0.0,0.0,0.829,32.2,-46.893,1.0,Exploratory mean <= annual limit
+Velachery (2024),Benzene (µg/m³),354,0.547,5.0,,,,0.805,38.2,-252.765,1.0,Exploratory mean <= annual limit
+Velachery (2024),CO (mg/m³),357,1.186,,,,,0.831,33.0,,,Not directly testable (8h/1h standard only)
+Velachery (2024),Ozone (µg/m³),354,20.763,,,,,0.896,19.4,,,Not directly testable (8h/1h standard only)

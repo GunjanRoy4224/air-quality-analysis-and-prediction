@@ -1,0 +1,9 @@
+pollutant,annual_limit,daily_24h_limit,short_term_period,unit,source_url
+PM2.5 (µg/m³),40.0,60.0,,µg/m³,https://cpcb.nic.in/air-quality-standard/
+PM10 (µg/m³),60.0,100.0,,µg/m³,https://cpcb.nic.in/air-quality-standard/
+NO2 (µg/m³),40.0,80.0,,µg/m³,https://cpcb.nic.in/air-quality-standard/
+SO2 (µg/m³),50.0,80.0,,µg/m³,https://cpcb.nic.in/air-quality-standard/
+NH3 (µg/m³),100.0,400.0,,µg/m³,https://cpcb.nic.in/air-quality-standard/
+Benzene (µg/m³),5.0,,,µg/m³,https://cpcb.nic.in/air-quality-standard/
+CO (mg/m³),,,8-hr (2) / 1-hr (4),mg/m³,https://cpcb.nic.in/air-quality-standard/
+Ozone (µg/m³),,,8-hr (100) / 1-hr (180),µg/m³,https://cpcb.nic.in/air-quality-standard/
