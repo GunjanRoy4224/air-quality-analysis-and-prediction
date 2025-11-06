@@ -1,0 +1,8 @@
+model,train_r2,test_r2,r2_gap,train_mse,test_mse,train_rmse,test_rmse,test_mae,cv_rmse,best_params
+Linear Regression,0.7973,0.6742,0.1231,362.137,370.356,19.03,19.245,12.564,,default
+Ridge (tuned),0.7964,0.6915,0.1049,363.67,350.741,19.07,18.728,12.098,20.06,{'model__alpha': 10.0}
+Lasso (tuned),0.7954,0.684,0.1114,365.514,359.238,19.118,18.954,12.151,20.068,{'model__alpha': 1.0}
+Decision Tree (untuned depth=4),0.8978,0.7583,0.1395,182.479,274.763,13.508,16.576,10.279,,default
+Decision Tree (tuned),0.8937,0.7583,0.1354,189.938,274.763,13.782,16.576,10.279,19.39,"{'model__max_depth': 4, 'model__min_samples_leaf': 3}"
+Random Forest (untuned baseline),0.9822,0.7889,0.1933,31.836,240.021,5.642,15.493,8.111,,default
+Random Forest (tuned),0.9553,0.8297,0.1256,79.888,193.557,8.938,13.912,8.706,19.161,"{'model__max_depth': 8, 'model__max_features': 0.7, 'model__min_samples_leaf': 2}"

@@ -1,0 +1,9 @@
+target,model,train_r2,test_r2,test_rmse,test_mae,cv_rmse,best_params
+PM2.5 (µg/m³),Persistence Baseline (y_{t-1}),,0.4984,12.657,8.824,,none
+PM2.5 (µg/m³),Ridge Regression,0.5959,0.5677,11.751,8.098,12.24,{'model__alpha': 50.0}
+PM2.5 (µg/m³),Random Forest,0.6714,0.4872,12.799,8.494,12.263,"{'model__max_depth': 6, 'model__min_samples_leaf': 20}"
+PM2.5 (µg/m³),HistGradientBoosting,0.6694,0.4508,13.245,8.449,12.557,"{'model__learning_rate': 0.03, 'model__max_depth': 3, 'model__max_iter': 100}"
+PM10 (µg/m³),Persistence Baseline (y_{t-1}),,0.7211,21.763,14.963,,none
+PM10 (µg/m³),Ridge Regression,0.5141,0.6421,24.655,16.005,22.413,{'model__alpha': 100.0}
+PM10 (µg/m³),Random Forest,0.6185,0.5638,27.216,16.744,22.194,"{'model__max_depth': 4, 'model__min_samples_leaf': 10}"
+PM10 (µg/m³),HistGradientBoosting,0.6424,0.5153,28.691,16.95,23.011,"{'model__learning_rate': 0.03, 'model__max_depth': 3, 'model__max_iter': 100}"

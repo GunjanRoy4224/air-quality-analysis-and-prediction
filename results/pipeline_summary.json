@@ -1,0 +1,9 @@
+{
+  "task_a_n_train": 282,
+  "task_a_n_test": 71,
+  "task_b_pm25_n_train": 1429,
+  "task_b_pm25_n_test": 346,
+  "task_b_pm10_n_train": 961,
+  "task_b_pm10_n_test": 343,
+  "pca_pc1_pc2_pct": 54.56
+}
